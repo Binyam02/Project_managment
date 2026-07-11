@@ -1,0 +1,295 @@
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header Card */
+.profile-header-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.profile-cover {
+  height: 200px;
+  background: linear-gradient(135deg, #1A56DB 0%, #3B82F6 100%);
+  position: relative;
+}
+
+.profile-info-section {
+  padding: 0 32px 32px 32px;
+  display: flex;
+  gap: 24px;
+  position: relative;
+}
+
+.profile-avatar-wrapper {
+  margin-top: -60px;
+  position: relative;
+}
+
+.profile-avatar-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  background: white;
+  object-fit: cover;
+}
+
+.profile-status-badge {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 20px;
+  height: 20px;
+  background-color: #10B981;
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+.profile-details-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-top: 16px;
+}
+
+.profile-text-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 4px 0;
+}
+
+.profile-role {
+  font-size: 15px;
+  font-weight: 500;
+  color: #4B5563;
+  margin: 0 0 8px 0;
+}
+
+.profile-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #6B7280;
+}
+
+.profile-location svg {
+  width: 16px;
+  height: 16px;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Content Grid */
+.profile-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  margin-bottom: 24px;
+}
+
+.profile-card:last-child {
+  margin-bottom: 0;
+}
+
+.profile-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 16px 0;
+}
+
+.profile-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.profile-section-header .profile-card-title {
+  margin-bottom: 0;
+}
+
+.profile-see-all {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1A56DB;
+  text-decoration: none;
+}
+
+.profile-see-all:hover {
+  text-decoration: underline;
+}
+
+.profile-about-text {
+  font-size: 14px;
+  color: #4B5563;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.profile-divider {
+  height: 1px;
+  background-color: #E5E7EB;
+  margin: 24px 0;
+}
+
+.profile-skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  background-color: #F3F4F6;
+  color: #374151;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.profile-contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #4B5563;
+}
+
+.profile-contact-list svg {
+  width: 18px;
+  height: 18px;
+  color: #9CA3AF;
+}
+
+/* Projects section in Profile */
+.profile-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+/* Activity Feed */
+.profile-activity-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+}
+
+.profile-activity-feed::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  left: 17px;
+  width: 2px;
+  background-color: #E5E7EB;
+  z-index: 0;
+}
+
+.activity-item {
+  display: flex;
+  gap: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.activity-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 4px solid white;
+}
+
+.activity-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.activity-icon.blue { background-color: #EFF6FF; color: #1A56DB; }
+.activity-icon.purple { background-color: #F5F3FF; color: #7C3AED; }
+.activity-icon.orange { background-color: #FFF7ED; color: #EA580C; }
+
+.activity-details {
+  padding-top: 4px;
+}
+
+.activity-text {
+  font-size: 14px;
+  color: #374151;
+  margin: 0 0 4px 0;
+  line-height: 1.5;
+}
+
+.activity-time {
+  font-size: 12px;
+  color: #9CA3AF;
+}
+
+@media (max-width: 1024px) {
+  .profile-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-info-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 16px;
+  }
+  
+  .profile-avatar-wrapper {
+    margin-top: -80px;
+  }
+  
+  .profile-details-wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .profile-location {
+    justify-content: center;
+  }
+}

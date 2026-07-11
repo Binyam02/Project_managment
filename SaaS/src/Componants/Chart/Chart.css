@@ -1,0 +1,30 @@
+/* Chart.css – glassmorphism container for the line chart */
+
+.chart-container {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.chart-container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 48px rgba(31, 38, 135, 0.45);
+}
+
+.chart-container svg {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 480px) {
+  .chart-container {
+    padding: 12px;
+  }
+}

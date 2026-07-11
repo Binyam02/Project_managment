@@ -1,0 +1,137 @@
+/* ProjectCard.css – Premium card styling with glassmorphism and status colors */
+
+/* Root card container */
+.project-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 48px 0 rgba(31, 38, 135, 0.45);
+}
+
+/* Header – title and status */
+.project-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent);
+}
+
+.project-title {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+.project-status {
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-transform: capitalize;
+}
+
+/* Status color helpers */
+.status-progress {
+  background: rgba(255, 165, 0, 0.2);
+  color: #ffa500;
+}
+
+.status-completed {
+  background: rgba(50, 205, 50, 0.2);
+  color: #32cd32;
+}
+
+.status-pending {
+  background: rgba(30, 144, 255, 0.2);
+  color: #1e90ff;
+}
+
+.status-review {
+  background: rgba(138, 43, 226, 0.2);
+  color: #8a2be2;
+}
+
+/* Progress section */
+.project-progress-section {
+  padding: 12px 20px;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #d0d0d0;
+  margin-bottom: 4px;
+}
+
+.progress-bar-bg {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  transition: width 0.3s ease;
+}
+
+/* Footer – team avatars and due date */
+.project-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04), transparent);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.project-team {
+  display: flex;
+  gap: 6px;
+}
+
+.team-avatar {
+  width: 28px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.25);
+  color: #111;
+  font-weight: 600;
+  font-size: 0.75rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+}
+
+.project-due-date {
+  font-size: 0.75rem;
+  color: #bbb;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .project-card-header,
+  .project-progress-section,
+  .project-card-footer {
+    padding: 12px 16px;
+  }
+  .project-title {
+    font-size: 1rem;
+  }
+}

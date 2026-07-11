@@ -1,0 +1,232 @@
+.calendar-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.calendar-title-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.calendar-title-group h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.btn-today {
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.calendar-nav {
+  display: flex;
+}
+
+.calendar-nav button {
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.calendar-nav button:first-child {
+  border-right: none;
+  border-top-left-radius: var(--radius-sm);
+  border-bottom-left-radius: var(--radius-sm);
+}
+
+.calendar-nav button:last-child {
+  border-top-right-radius: var(--radius-sm);
+  border-bottom-right-radius: var(--radius-sm);
+}
+
+.calendar-month {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 15px;
+}
+
+.calendar-view-toggles {
+  display: flex;
+  background-color: var(--bg-main);
+  border-radius: var(--radius-sm);
+  padding: 4px;
+}
+
+.calendar-view-toggles button {
+  padding: 6px 16px;
+  border: none;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.calendar-view-toggles button.active {
+  background-color: var(--bg-surface);
+  color: var(--primary-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.calendar-grid {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  overflow: hidden; /* Ensures borders round nicely */
+}
+
+.calendar-days-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-main);
+}
+
+.day-name {
+  padding: 12px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-right: 1px solid var(--border-color);
+}
+.day-name:last-child { 
+  border-right: none; 
+}
+
+.calendar-days-body {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.calendar-cell {
+  min-height: 110px;
+  padding: 8px;
+  border-right: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--bg-surface);
+}
+
+.calendar-cell:nth-child(7n) { 
+  border-right: none; 
+}
+.calendar-cell:nth-last-child(-n+7) { 
+  border-bottom: none; 
+}
+
+.cell-date {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-align: right;
+  margin-right: 4px;
+}
+
+.prev-month .cell-date {
+  color: var(--text-muted);
+}
+
+.calendar-event {
+  padding: 6px 8px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-left: 3px solid transparent;
+}
+
+.event-title {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.event-subtitle {
+  font-size: 11px;
+}
+
+/* Event Color Variations */
+.event-blue {
+  background-color: var(--primary-light);
+  color: var(--primary-hover);
+  border-left-color: var(--primary-color);
+}
+
+.event-green {
+  background-color: var(--status-success-bg);
+  color: #047857;
+  border-left-color: var(--status-success);
+}
+
+.event-purple {
+  background-color: #f3e8ff;
+  color: #7e22ce;
+  border-left-color: #a855f7;
+}
+
+.event-red {
+  background-color: var(--status-danger-bg);
+  color: #b91c1c;
+  border-left-color: var(--status-danger);
+}
+
+/* Day View Styles */
+.calendar-day-view {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  overflow: hidden;
+}
+
+.day-hour-row {
+  display: flex;
+  min-height: 80px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.day-hour-row:last-child {
+  border-bottom: none;
+}
+
+.hour-label {
+  width: 80px;
+  padding: 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  border-right: 1px solid var(--border-color);
+  background-color: var(--bg-main);
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.hour-content {
+  flex: 1;
+  padding: 8px;
+  position: relative;
+}

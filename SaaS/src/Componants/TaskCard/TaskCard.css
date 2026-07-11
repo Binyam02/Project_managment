@@ -1,0 +1,82 @@
+/* TaskCard.css – Premium card styling with glassmorphism and status colors */
+
+.task-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 48px 0 rgba(31, 38, 135, 0.45);
+}
+
+.task-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent);
+}
+
+.task-title {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+.task-status {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-transform: capitalize;
+}
+
+/* Reuse status color helpers */
+.status-progress {
+  background: rgba(255, 165, 0, 0.2);
+  color: #ffa500;
+}
+
+.status-completed {
+  background: rgba(50, 205, 50, 0.2);
+  color: #32cd32;
+}
+
+.status-pending {
+  background: rgba(30, 144, 255, 0.2);
+  color: #1e90ff;
+}
+
+.task-card-body {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04), transparent);
+}
+
+.task-assignee,
+.task-due-date {
+  font-size: 0.75rem;
+  color: #d0d0d0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .task-card-header,
+  .task-card-body {
+    padding: 10px 12px;
+  }
+  .task-title {
+    font-size: 0.9rem;
+  }
+}

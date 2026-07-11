@@ -1,0 +1,10 @@
+{
+  "name": "forex-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix SaaS run dev",
+    "build": "npm --prefix SaaS run build",
+    "preview": "npm --prefix SaaS run preview",
+    "lint": "npm --prefix SaaS run lint"
+  }
+}

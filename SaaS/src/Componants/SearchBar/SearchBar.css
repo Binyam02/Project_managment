@@ -1,0 +1,31 @@
+.search-bar-component {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Override the default input styles for the search bar specifically */
+.search-input-override .input-field {
+  background-color: var(--bg-main); /* Slightly darker/grey background than the header */
+  border-color: transparent;
+  border-radius: 8px; /* Slightly more rounded than standard inputs if desired */
+  transition: background-color 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.search-input-override .input-field:hover {
+  background-color: #e5e7eb; /* Slightly darker on hover */
+}
+
+/* Dark mode specific hover state */
+[data-theme='dark'] .search-input-override .input-field:hover {
+  background-color: #374151;
+}
+
+.search-input-override .input-field:focus {
+  background-color: var(--bg-surface);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.search-input-override .input-icon {
+  color: var(--text-muted);
+}

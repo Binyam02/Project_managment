@@ -1,0 +1,146 @@
+.register-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #F8FAFC; 
+  padding: 24px;
+  font-family: 'Inter', sans-serif;
+}
+
+.register-card {
+  display: flex;
+  width: 100%;
+  max-width: 900px;
+  min-height: 650px;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+/* Left Side - Illustration */
+.register-illustration-side {
+  flex: 1;
+  background-color: #F0F4F8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  position: relative;
+}
+
+.illustration-wrapper {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.illustration-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* Right Side - Form */
+.register-form-side {
+  flex: 1;
+  padding: 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.register-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  background-color: #1A56DB;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+.register-header {
+  margin-bottom: 24px;
+}
+
+.register-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+}
+
+.register-subtitle {
+  font-size: 15px;
+  color: #6B7280;
+  margin: 0;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-footer {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.signin-text {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0;
+}
+
+.signin-link {
+  color: #1A56DB;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+.signin-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .register-card {
+    flex-direction: column;
+  }
+  
+  .register-illustration-side {
+    display: none;
+  }
+  
+  .register-form-side {
+    padding: 32px 24px;
+  }
+}

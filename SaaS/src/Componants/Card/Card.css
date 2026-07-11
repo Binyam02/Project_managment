@@ -1,0 +1,60 @@
+.card-component {
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Stat Card Specific */
+.stat-card {
+  gap: 16px;
+  min-width: 200px;
+  flex: 1;
+}
+
+.stat-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.color-blue { color: var(--primary-color); }
+.color-green { color: var(--status-success); }
+.color-orange { color: var(--status-warning); }
+.color-red { color: var(--status-danger); }
+.color-default { color: var(--text-secondary); }
+
+.stat-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.stat-trend {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.trend-up {
+  color: var(--status-success);
+}
+
+.trend-down {
+  color: var(--status-danger);
+}
+
+.trend-icon {
+  font-weight: bold;
+}
+
+.trend-text {
+  color: var(--text-muted); /* Make the "from last month" text lighter */
+  font-weight: 400;
+}
