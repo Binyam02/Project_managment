@@ -1,6 +1,6 @@
 # Project Management Dashboard
 
-A modern and responsive project management dashboard designed to help teams organize projects, monitor progress, manage tasks, and track business performance from a centralized workspace.
+A modern and responsive project management dashboard designed to help teams organize projects,monitor progress,manage tasks and track business performance from a centralized workspace.
 
 ## Live Demo
 
@@ -9,11 +9,11 @@ https://project-managment-blush.vercel.app/
 
 ## Overview
 
-This project is a frontend dashboard application focused on building a clean, scalable, and user-friendly management experience.
+This project is a frontend dashboard application focused on building a clean,scalable and user-friendly management experience.
 
-The dashboard provides an overview of key business metrics, project activity, tasks, and team performance through an intuitive interface with data visualization and responsive layouts.
+The dashboard provides an overview of key business metrics,project activity,tasks and team performance through an intuitive interface with data visualization and responsive layouts.
 
-The project was built to strengthen my skills in modern frontend development, reusable UI architecture, dashboard design, and data-driven interfaces.
+The project was built to strengthen my skills in modern frontend development,reusable UI architecture,dashboard design and data-driven interfaces.
 
 ## Features
 
