@@ -5,7 +5,7 @@ A modern and responsive project management dashboard designed to help teams orga
 ## Live Demo
 
 https://project-managment-blush.vercel.app/
-![image_alt]
+![image_alt]{https://github.com/Binyam02/Project_managment/blob/e9ac14f8a49a270503c65c0d3aefab22538490b3/proj.mgt.png}
 
 ## Overview
 
